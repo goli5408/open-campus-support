@@ -1,0 +1,21 @@
+name: "Course Request / 課程推薦"
+description: "Recommend an official university course / 推薦大學官方課程"
+title: "[Course] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Public issue / 公開議題。** Do not share personal information, credentials, private learning records or sensitive screenshots. 請勿提供個資、登入憑證、私人學習紀錄或敏感截圖。"
+  - type: input
+    id: course
+    attributes:
+      label: "Course and university / 課程與學校"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Official course URL / 官方課程網址"
+  - type: textarea
+    id: reason
+    attributes:
+      label: "Why this course? / 推薦原因"
