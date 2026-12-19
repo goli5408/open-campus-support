@@ -1,0 +1,28 @@
+name: "Broken Video / 影片失效"
+description: "Report a lecture that does not play / 回報無法播放的講次"
+title: "[Video] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Public issue / 公開議題。** Do not share personal information, credentials, private learning records or sensitive screenshots. 請勿提供個資、登入憑證、私人學習紀錄或敏感截圖。"
+  - type: input
+    id: lecture
+    attributes:
+      label: "Course and lecture / 課程與講次"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Public lecture URL / 公開講次網址"
+      description: "Remove private tokens or parameters. / 請移除私人權杖或參數。"
+  - type: textarea
+    id: symptom
+    attributes:
+      label: "What happened? / 發生什麼狀況？"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Browser, device and build / 瀏覽器、裝置與版本"
